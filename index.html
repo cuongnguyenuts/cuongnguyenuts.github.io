@@ -3,24 +3,87 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nguyễn Kiên Cường</title>
-  <style>
-    body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; padding: 0 16px; line-height: 1.6; }
-    h1, h2 { color: #1f4e78; }
-  </style>
+  <meta name="description" content="Trang giới thiệu bản thân của Nguyễn Kiên Cường, sinh viên ngành Công nghệ thông tin, Trường Đại học Giao thông vận tải.">
+  <title>Nguyễn Kiên Cường - Trang giới thiệu</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Xin chào, mình là Nguyễn Kiên Cường</h1>
-  <p>Sinh viên năm nhất ngành Công nghệ thông tin, Trường Đại học Giao thông vận tải.</p>
+  <header class="hero">
+    <img src="avatar.svg" alt="Ảnh đại diện hình tròn có chữ cái K của Nguyễn Kiên Cường" width="140" height="140">
+    <div>
+      <h1>Xin chào, mình là Nguyễn Kiên Cường</h1>
+      <p>Sinh viên năm nhất ngành Công nghệ thông tin, Trường Đại học Giao thông vận tải.</p>
+    </div>
+  </header>
 
-  <h2>Mục tiêu nghề nghiệp</h2>
-  <p>Trở thành Lập trình viên Web.</p>
+  <nav>
+    <a href="#gioi-thieu">Giới thiệu</a>
+    <a href="#ky-nang">Kỹ năng</a>
+    <a href="#lo-trinh">Lộ trình</a>
+    <a href="#lien-he">Liên hệ</a>
+  </nav>
 
-  <h2>Kỹ năng đang học</h2>
-  <ul>
-    <li>HTML5, CSS3, JavaScript</li>
-    <li>Git và GitHub</li>
-    <li>Python, C, tiếng Anh chuyên ngành</li>
-  </ul>
+  <main>
+    <section id="gioi-thieu">
+      <h2>Giới thiệu</h2>
+      <p>Mình đang học những kiến thức nền tảng của ngành Công nghệ thông tin và định hướng trở thành Lập trình viên Web. Mục tiêu ngắn hạn là nắm vững HTML, CSS, JavaScript và làm được một website hoàn chỉnh.</p>
+    </section>
+
+    <section id="ky-nang">
+      <h2>Kỹ năng đang học</h2>
+      <ul>
+        <li>HTML5, CSS3, JavaScript</li>
+        <li>Git và GitHub</li>
+        <li>Lập trình cơ bản (Python, C)</li>
+        <li>Tiếng Anh chuyên ngành</li>
+      </ul>
+    </section>
+
+    <section id="lo-trinh">
+      <h2>Lộ trình học tập 4 năm (rút gọn)</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Dự kiến các giai đoạn học tập</caption>
+          <thead>
+            <tr><th>Năm</th><th>Trọng tâm</th><th>Kết quả mong muốn</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Năm 1</td><td>Nhập môn CNTT, lập trình cơ bản, HTML/CSS</td><td>Làm được trang web tĩnh</td></tr>
+            <tr><td>Năm 2</td><td>Cấu trúc dữ liệu, cơ sở dữ liệu, JavaScript</td><td>Làm được web có tương tác</td></tr>
+            <tr><td>Năm 3</td><td>Lập trình web, mạng máy tính, làm việc nhóm</td><td>Tham gia dự án, thực tập</td></tr>
+            <tr><td>Năm 4</td><td>Đồ án tốt nghiệp</td><td>Sẵn sàng đi làm</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="lien-ket">
+      <h2>Liên kết</h2>
+      <ul>
+        <li><a href="https://github.com/cuongnguyenuts" target="_blank" rel="noopener">Trang GitHub của mình</a></li>
+        <li><a href="https://fit.utc.edu.vn" target="_blank" rel="noopener">Khoa Công nghệ thông tin, Đại học Giao thông vận tải</a></li>
+      </ul>
+    </section>
+
+    <section id="lien-he">
+      <h2>Liên hệ</h2>
+      <form action="mailto:cuongnguyen.uts@gmail.com" method="post" enctype="text/plain">
+        <label for="ten">Họ và tên</label>
+        <input type="text" id="ten" name="ten" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="noidung">Nội dung</label>
+        <textarea id="noidung" name="noidung" rows="5" required></textarea>
+
+        <button type="submit">Gửi</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Nguyễn Kiên Cường</p>
+  </footer>
 </body>
 </html>
